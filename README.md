@@ -1,6 +1,3 @@
-<div align="right">
-  <sub>LANGUAGE &nbsp; / &nbsp; <strong>ENGLISH</strong> &nbsp; · &nbsp; <a href="./README.fa.md">فارسی</a></sub>
-</div>
 
 <div align="center">
 
