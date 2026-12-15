@@ -1,8 +1,4 @@
-<div dir="ltr" align="right">
 
-**EN** &nbsp;·&nbsp; <a href="./README.fa.md">فارسی</a>
-
-</div>
 
 <div align="center">
 
