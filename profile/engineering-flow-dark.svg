@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="280" viewBox="0 0 760 280" role="img" aria-labelledby="title desc">
+  <title id="title">MR engineering process</title>
+  <desc id="desc">A six-step engineering journey from understanding and analysis to modeling, architecture, development, and evolution.</desc>
+  <rect x="1" y="1" width="758" height="278" rx="16" fill="#07111F" stroke="#25465D" stroke-width="1.2"/>
+  <g fill="none" stroke="#31566B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M240 72 H266 M490 72 H516 M630 120 V156"/>
+      <path d="M520 208 H494 M270 208 H244"/>
+    </g>
+    <g fill="#67E8F9">
+      <path d="M262 67 L269 72 L262 77 Z"/><path d="M512 67 L519 72 L512 77 Z"/>
+      <path d="M625 151 L630 158 L635 151 Z"/>
+      <path d="M498 203 L491 208 L498 213 Z"/><path d="M248 203 L241 208 L248 213 Z"/>
+    </g>
+  <g>
+          <rect x="20" y="24" width="220" height="96" rx="11" fill="#0D1D2E" stroke="#25465D" stroke-width="1.3"/>
+          <text x="36" y="52" fill="#67E8F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">01</text>
+          <text x="36" y="78" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="0.3">UNDERSTANDING</text>
+          <text x="36" y="100" fill="#CBD5E1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">Context &amp; purpose</text>
+        </g><g>
+          <rect x="270" y="24" width="220" height="96" rx="11" fill="#0D1D2E" stroke="#25465D" stroke-width="1.3"/>
+          <text x="286" y="52" fill="#67E8F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">02</text>
+          <text x="286" y="78" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="0.3">ANALYSIS</text>
+          <text x="286" y="100" fill="#CBD5E1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">Needs &amp; constraints</text>
+        </g><g>
+          <rect x="520" y="24" width="220" height="96" rx="11" fill="#0D1D2E" stroke="#25465D" stroke-width="1.3"/>
+          <text x="536" y="52" fill="#67E8F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">03</text>
+          <text x="536" y="78" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="0.3">MODELING</text>
+          <text x="536" y="100" fill="#CBD5E1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">Logic &amp; relationships</text>
+        </g><g>
+          <rect x="20" y="160" width="220" height="96" rx="11" fill="#0D1D2E" stroke="#25465D" stroke-width="1.3"/>
+          <text x="36" y="188" fill="#67E8F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">06</text>
+          <text x="36" y="214" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="0.3">EVOLUTION</text>
+          <text x="36" y="236" fill="#CBD5E1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">Improve &amp; adapt</text>
+        </g><g>
+          <rect x="270" y="160" width="220" height="96" rx="11" fill="#0D1D2E" stroke="#25465D" stroke-width="1.3"/>
+          <text x="286" y="188" fill="#67E8F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">05</text>
+          <text x="286" y="214" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="0.3">DEVELOPMENT</text>
+          <text x="286" y="236" fill="#CBD5E1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">Build &amp; integrate</text>
+        </g><g>
+          <rect x="520" y="160" width="220" height="96" rx="11" fill="#0D1D2E" stroke="#25465D" stroke-width="1.3"/>
+          <text x="536" y="188" fill="#67E8F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">04</text>
+          <text x="536" y="214" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="0.3">ARCHITECTURE</text>
+          <text x="536" y="236" fill="#CBD5E1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">Structure &amp; boundaries</text>
+        </g>
+</svg>

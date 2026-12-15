@@ -1,49 +1,32 @@
 <div align="left">
-  <a href="./README.md"><img src="https://img.shields.io/badge/EN-ENGLISH-334155?style=for-the-badge&labelColor=0B1220" alt="English version"/></a>
-  <a href="./README.fa.md"><img src="https://img.shields.io/badge/FA-فارسی-0F766E?style=for-the-badge&labelColor=0B1220" alt="نسخه فارسی — فعال"/></a>
+  <sub>زبان / <a href="./README.md">ENGLISH</a> &nbsp; · &nbsp; <strong>فارسی</strong></sub>
 </div>
-
-<div dir="rtl" align="right">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,35:10243D,70:124E59,100:0F766E&height=245&section=header&text=MOHSEN%20RAHMI&fontSize=54&fontColor=F8FAFC&fontAlignY=36&desc=SOFTWARE%20ENGINEER%20%20%2F%20%20SYSTEMS%20ANALYST%20%20%2F%20%20FULL-STACK%20DEVELOPER&descSize=13&descAlignY=58&animation=fadeIn" alt="محسن رحمی — مهندسی فراتر از کدنویسی"/>
 
 <div align="center">
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Vazirmatn&weight=600&size=17&duration=2700&pause=900&color=67E8F9&center=true&vCenter=true&width=800&height=45&lines=%D9%85%D9%87%D9%86%D8%AF%D8%B3%DB%8C+%D9%81%D8%B1%D8%A7%D8%AA%D8%B1+%D8%A7%D8%B2+%DA%A9%D8%AF%D9%86%D9%88%DB%8C%D8%B3%DB%8C;%D8%A7%D8%B2+%D8%AA%D8%AD%D9%84%DB%8C%D9%84+%D8%AA%D8%A7+%D9%85%D8%B9%D9%85%D8%A7%D8%B1%DB%8C+%D9%88+%D8%AA%D9%88%D8%B3%D8%B9%D9%87;%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C+%D8%B3%DB%8C%D8%B3%D8%AA%D9%85%D9%87%D8%A7%D8%8C+%D9%85%D9%87%D9%86%D8%AF%D8%B3%DB%8C+%D8%B1%D8%A7%D9%87%DA%A9%D8%A7%D8%B1%D9%87%D8%A7;%D8%AA%D8%A8%D8%AF%DB%8C%D9%84+%D9%BE%DB%8C%DA%86%DB%8C%D8%AF%DA%AF%DB%8C+%D8%A8%D9%87+%D8%B3%D8%A7%D8%AF%DA%AF%DB%8C" alt="معرفی متحرک محسن رحمی"/>
-
-<br/>
-
-### مهندس نرم‌افزار · توسعه‌دهنده فول‌استک · تحلیل‌گر سیستم
-
-**تحلیل دقیق؛ معماری هوشمندانه؛ مهندسی هدفمند.**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/hero-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./profile/hero-light.svg"/>
+  <img width="100%" src="./profile/hero-dark.svg" alt="محسن رحمی — MR، مهندسی فراتر از کدنویسی"/>
+</picture>
 
 <br/>
 
-<sub>تفکر تحلیلی &nbsp; / &nbsp; نگاه معماری &nbsp; / &nbsp; اجرای مهندسی</sub>
+<a href="https://github.com/imohsenrahmi"><img src="https://img.shields.io/badge/GITHUB-پروفایل-10243D?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="پروفایل گیت‌هاب"/></a>
+<a href="https://github.com/imohsenrahmi?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-مخازن%20منتخب-0F766E?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="مخازن منتخب"/></a>
+<a href="https://github.com/imohsenrahmi/portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-وب‌سایت%20شخصی-155E75?style=for-the-badge&logo=googlechrome&logoColor=F8FAFC" alt="وب‌سایت شخصی"/></a>
 
-<br/><br/>
+<br/>
 
-<a href="https://github.com/imohsenrahmi"><img src="https://img.shields.io/badge/GITHUB-مشاهده%20پروفایل-111827?style=for-the-badge&logo=github&logoColor=white" alt="پروفایل گیت‌هاب"/></a>
-<a href="https://github.com/imohsenrahmi?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-پروژه‌های%20من-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="پروژه‌ها"/></a>
-<a href="https://github.com/imohsenrahmi/portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-وب‌سایت%20شخصی-155E75?style=for-the-badge&logo=googlechrome&logoColor=white" alt="پورتفولیو"/></a>
-
-<br/><br/>
-
-<strong>MR — ENGINEERING BEYOND CODE</strong>
+<sub>تحلیل دقیق. &nbsp; معماری هوشمندانه. &nbsp; مهندسی هدفمند.</sub>
 
 </div>
-
-</div>
-
-<br/>
 
 <div align="center">
 
-| بازدید پروفایل | دنبال‌کنندگان | فعالیت ماهانه | وضعیت گردش‌کار |
+| بازدید پروفایل | دنبال‌کنندگان | مشارکت ماهانه | گردش‌کار تصاویر |
 |:---:|:---:|:---:|:---:|
-| <img src="https://komarev.com/ghpvc/?username=imohsenrahmi&label=VIEWS&color=0F766E&style=flat-square" alt="بازدید"/> | <img src="https://img.shields.io/github/followers/imohsenrahmi?label=FOLLOWERS&style=flat-square&color=0F766E" alt="دنبال‌کنندگان"/> | <img src="https://img.shields.io/github/commit-activity/m/imohsenrahmi/imohsenrahmi?label=COMMITS&style=flat-square&color=155E75" alt="فعالیت"/> | <img src="https://img.shields.io/github/actions/workflow/status/imohsenrahmi/imohsenrahmi/profile-visuals.yml?label=VISUALS&style=flat-square" alt="وضعیت Workflow"/> |
+| <img src="https://komarev.com/ghpvc/?username=imohsenrahmi&label=VIEWS&color=0F766E&style=flat-square" alt="بازدید پروفایل"/> | <img src="https://img.shields.io/github/followers/imohsenrahmi?label=FOLLOWERS&style=flat-square&color=0F766E" alt="دنبال‌کنندگان"/> | <img src="https://img.shields.io/github/commit-activity/m/imohsenrahmi/imohsenrahmi?label=COMMITS&style=flat-square&color=155E75" alt="مشارکت ماهانه"/> | <img src="https://img.shields.io/github/actions/workflow/status/imohsenrahmi/imohsenrahmi/profile-visuals.yml?label=REFRESH&style=flat-square" alt="وضعیت گردش‌کار تصاویر"/> |
 
 </div>
 
@@ -53,89 +36,13 @@
 
 <sub>۰۱ &nbsp; / &nbsp; هویت حرفه‌ای</sub>
 
-## مهندسی، فراتر از کدنویسی
+# مهندسی، شیوه‌ای از اندیشیدن است.
 
-من **محسن رحمی** هستم؛ مهندس نرم‌افزار، توسعه‌دهنده فول‌استک و تحلیل‌گر سیستم با تمرکز بر مهندسی نرم‌افزار، معماری سامانه‌ها، طراحی پایگاه داده و توسعه سیستم‌های اطلاعاتی.
+**من فقط نرم‌افزار توسعه نمی‌دهم؛ مسئله را تحلیل می‌کنم، سیستم را طراحی می‌کنم و راهکار را مهندسی می‌کنم.**
 
-نگاه من به توسعه نرم‌افزار فراتر از پیاده‌سازی است. توسعه را یک فرایند کامل مهندسی می‌دانم که با شناخت مسئله آغاز می‌شود و با خلق راهکاری ساختارمند، قابل نگهداری و متناسب با نیازهای واقعی به نتیجه می‌رسد.
+من **محسن رحمی** هستم؛ مهندس نرم‌افزار، توسعه‌دهنده فول‌استک و تحلیل‌گر سیستم با تمرکز بر مهندسی نرم‌افزار، سامانه‌های اطلاعاتی، معماری نرم‌افزار و طراحی پایگاه داده.
 
-</div>
-
-<table>
-<tr>
-<td width="50%" align="center" valign="top">
-
-<sub>01 / ANALYSIS</sub>
-
-### تحلیل
-
-شناخت نیازهای کسب‌وکار، فرایندها، محدودیت‌ها و الزامات واقعی.
-
-</td>
-<td width="50%" align="center" valign="top">
-
-<sub>02 / ARCHITECTURE</sub>
-
-### معماری
-
-طراحی ساختار سیستم، روابط، اجزا و زیرساخت فنی.
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
-
-<sub>03 / ENGINEERING</sub>
-
-### مهندسی
-
-توسعه نرم‌افزار، پایگاه داده، API و یکپارچه‌سازی.
-
-</td>
-<td width="50%" align="center" valign="top">
-
-<sub>04 / EVOLUTION</sub>
-
-### تکامل
-
-بهبود کیفیت، پایداری، نگهداری و توسعه‌پذیری سیستم.
-
-</td>
-</tr>
-</table>
-
-<div dir="rtl" align="right">
-
-هدف من تبدیل پیچیدگی به ساختار و تبدیل نیازهای واقعی به راهکارهای نرم‌افزاری مهندسی‌شده است.
-
----
-
-<sub>۰۲ &nbsp; / &nbsp; تجربه حرفه‌ای</sub>
-
-## تجربه در مقیاس سامانه‌های سازمانی
-
-</div>
-
-<div align="center">
-
-# ۱۳
-
-### سامانه جامع اطلاعاتی و نرم‌افزاری
-
-<sub>مشارکت در چرخه مهندسی ۱۳ سامانه اطلاعاتی و نرم‌افزاری برای وزارت آموزش‌وپرورش</sub>
-
-<br/>
-
-<img src="https://img.shields.io/badge/SYSTEMS%20ANALYSIS-0F766E?style=flat-square"/>
-<img src="https://img.shields.io/badge/SOFTWARE%20ARCHITECTURE-155E75?style=flat-square"/>
-<img src="https://img.shields.io/badge/DATABASE%20ENGINEERING-1D4ED8?style=flat-square"/>
-<img src="https://img.shields.io/badge/FULL--STACK-334155?style=flat-square"/>
-
-</div>
-
-<div dir="rtl" align="right">
-
-در مسیر حرفه‌ای خود، در چرخه تحلیل، طراحی، معماری، توسعه، پیاده‌سازی، تحویل و پشتیبانی **۱۳ سامانه جامع اطلاعاتی و نرم‌افزاری برای وزارت آموزش‌وپرورش** مشارکت داشته‌ام.
+نگاه من به توسعه نرم‌افزار، نگاهی فراتر از پیاده‌سازی است. توسعه را یک چرخه کامل مهندسی می‌دانم: شناخت مسئله، مدل‌سازی حوزه، طراحی معماری، پیاده‌سازی راهکار و بهبود مستمر آن متناسب با نیازهای واقعی.
 
 </div>
 
@@ -143,9 +50,80 @@
 <tr>
 <td width="50%" valign="top">
 
-<sub>مرحله ۰۱</sub>
+<sub>01 / ANALYSIS</sub>
+
+### تحلیل مسئله
+
+<div dir="rtl" align="right">شناخت نیازهای کسب‌وکار، فرایندها، محدودیت‌ها، نیازمندی‌ها و بستری که سامانه باید در آن فعالیت کند.</div>
+
+</td>
+<td width="50%" valign="top">
+
+<sub>02 / ARCHITECTURE</sub>
+
+### ساختاردهی سیستم
+
+<div dir="rtl" align="right">تعریف مسئولیت‌ها، مدل‌های اطلاعاتی، ارتباطات و زیرساخت فنی موردنیاز برای راهکار.</div>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<sub>03 / ENGINEERING</sub>
+
+### تبدیل طراحی به نرم‌افزار
+
+<div dir="rtl" align="right">ساخت برنامه‌ها، پایگاه‌های داده، APIها، یکپارچه‌سازی‌ها و پیاده‌سازی‌های قابل نگهداری.</div>
+
+</td>
+<td width="50%" valign="top">
+
+<sub>04 / EVOLUTION</sub>
+
+### بهبود و تکامل
+
+<div dir="rtl" align="right">توجه به پایداری، نگهداری‌پذیری، بهینه‌سازی و ارزش بلندمدت هم‌زمان با تغییر نیازها.</div>
+
+</td>
+</tr>
+</table>
+
+<div dir="rtl" align="right">
+
+هدف من تبدیل پیچیدگی به شفافیت و تبدیل نیازهای واقعی به نرم‌افزاری ساختارمند و مهندسی‌شده است.
+
+---
+
+<sub>۰۲ &nbsp; / &nbsp; تجربه مهندسی سازمانی</sub>
+
+# ۱۳
+
+### سامانه‌های اطلاعاتی و نرم‌افزاری
+
+**مشارکت در چرخه مهندسی ۱۳ سامانه اطلاعاتی و نرم‌افزاری برای وزارت آموزش‌وپرورش.**
+
+</div>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/experience-flow-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./profile/experience-flow-light.svg"/>
+  <img width="100%" src="./profile/experience-flow-dark.svg" alt="چهار مرحله چرخه مهندسی: تحلیل، معماری، توسعه، تحویل و تکامل"/>
+</picture>
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<sub>PHASE 01</sub>
 
 ### تحلیل سیستم
+
+<div dir="rtl" align="right">
 
 - مهندسی نیازمندی‌ها
 - تحلیل فرایندهای کسب‌وکار
@@ -153,12 +131,16 @@
 - شناخت نیازهای عملیاتی
 - تعریف رفتار سیستم
 
+</div>
+
 </td>
 <td width="50%" valign="top">
 
-<sub>مرحله ۰۲</sub>
+<sub>PHASE 02</sub>
 
 ### معماری و طراحی
+
+<div dir="rtl" align="right">
 
 - معماری نرم‌افزار
 - مدل‌سازی سیستم
@@ -166,14 +148,18 @@
 - طراحی پایگاه داده
 - طراحی راهکار فنی
 
+</div>
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<sub>مرحله ۰۳</sub>
+<sub>PHASE 03</sub>
 
 ### مهندسی و توسعه
+
+<div dir="rtl" align="right">
 
 - پیاده‌سازی فول‌استک
 - توسعه فرانت‌اند و بک‌اند
@@ -181,12 +167,16 @@
 - پیاده‌سازی داده
 - یکپارچه‌سازی سامانه‌ها
 
+</div>
+
 </td>
 <td width="50%" valign="top">
 
-<sub>مرحله ۰۴</sub>
+<sub>PHASE 04</sub>
 
 ### تحویل و تکامل
+
+<div dir="rtl" align="right">
 
 - پیاده‌سازی سامانه
 - استقرار و تحویل
@@ -194,19 +184,21 @@
 - بهینه‌سازی
 - بهبود مستمر
 
+</div>
+
 </td>
 </tr>
 </table>
 
 <div dir="rtl" align="right">
 
-ارزش این تجربه در درک نرم‌افزار به‌عنوان یک سیستم یکپارچه است؛ سیستمی که در آن منطق کسب‌وکار، داده، معماری، رابط کاربری و فرایندهای سازمانی باید در کنار یکدیگر درست عمل کنند.
+این تجربه، درک من از نرم‌افزار به‌عنوان یک سامانه اطلاعاتی یکپارچه را تقویت کرده است؛ سامانه‌ای که در آن منطق کسب‌وکار، داده، معماری، رابط‌ها و فرایندهای سازمانی باید هماهنگ عمل کنند.
 
 ---
 
 <sub>۰۳ &nbsp; / &nbsp; توانمندی‌های مهندسی</sub>
 
-## چهار حوزه تخصصی؛ یک نگاه مهندسی
+# چهار حوزه تخصصی؛ یک نگاه مهندسی
 
 </div>
 
@@ -218,7 +210,9 @@
 
 ### مهندسی نرم‌افزار
 
-طراحی و پیاده‌سازی راهکارهای نرم‌افزاری کامل.
+<div dir="rtl" align="right">مهندسی و پیاده‌سازی برنامه‌های نرم‌افزاری کامل، از ایده تا اجرا.</div>
+
+<div dir="rtl" align="right">
 
 - توسعه فول‌استک
 - توسعه فرانت‌اند
@@ -226,7 +220,9 @@
 - طراحی APIهای RESTful
 - یکپارچه‌سازی سامانه‌ها
 - بهینه‌سازی نرم‌افزار
-- پیاده‌سازی ساختارمند
+- پیاده‌سازی ساختارمند و قابل نگهداری
+
+</div>
 
 </td>
 <td width="50%" valign="top">
@@ -235,15 +231,19 @@
 
 ### معماری سیستم
 
-طراحی ساختارهایی با مسئولیت‌های روشن و قابلیت توسعه.
+<div dir="rtl" align="right">طراحی سیستم‌هایی با مسئولیت‌های روشن و ساختار قابل توسعه.</div>
+
+<div dir="rtl" align="right">
 
 - معماری نرم‌افزار
-- تحلیل و طراحی سیستم
+- طراحی سیستم
 - مدل‌سازی اطلاعات
 - معماری اجزا
 - طراحی منطق کسب‌وکار
 - طراحی راهکار فنی
-- مهندسی چرخه عمر سیستم
+- چرخه عمر سیستم
+
+</div>
 
 </td>
 </tr>
@@ -254,7 +254,9 @@
 
 ### مهندسی داده
 
-ایجاد زیرساخت‌های مطمئن برای ذخیره‌سازی و مدیریت اطلاعات.
+<div dir="rtl" align="right">ساخت بنیان‌های مطمئن اطلاعاتی و پایگاه داده.</div>
+
+<div dir="rtl" align="right">
 
 - معماری پایگاه داده
 - مدل‌سازی داده
@@ -264,22 +266,28 @@
 - یکپارچگی داده
 - بهینه‌سازی پایگاه داده
 
+</div>
+
 </td>
 <td width="50%" valign="top">
 
-<sub>04 / BUSINESS INTELLIGENCE</sub>
+<sub>04 / BUSINESS & SYSTEMS ANALYSIS</sub>
 
 ### تحلیل کسب‌وکار و سیستم
 
-تبدیل نیازهای سازمانی به راهکارهای فنی و قابل اجرا.
+<div dir="rtl" align="right">پیوند دادن نیازهای سازمانی با راهکارهای فنی.</div>
+
+<div dir="rtl" align="right">
 
 - تحلیل کسب‌وکار
 - مهندسی نیازمندی‌ها
 - مدل‌سازی فرایند
-- مستندسازی نیازمندی‌ها
+- مستندات عملکردی
 - تحلیل عملیات
-- اتوماسیون فرایندها
-- ارزیابی راهکارها
+- اتوماسیون فرایند
+- ارزیابی راهکار
+
+</div>
 
 </td>
 </tr>
@@ -289,34 +297,37 @@
 
 <div dir="rtl" align="right">
 
-<sub>۰۴ &nbsp; / &nbsp; فناوری‌ها و ابزارها</sub>
+<sub>۰۴ &nbsp; / &nbsp; اکوسیستم فناوری</sub>
 
-## ابزارهای تبدیل ایده به سیستم
+# ابزارهایی برای تبدیل ایده به سیستم
 
 </div>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,react,nodejs,postgres,mongodb,git,github&theme=dark&perline=7" alt="فناوری‌ها و ابزارهای فنی"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/SOFTWARE%20ARCHITECTURE-0B1220?style=flat-square"/>
-<img src="https://img.shields.io/badge/SYSTEMS%20ANALYSIS-0B1220?style=flat-square"/>
-<img src="https://img.shields.io/badge/DATABASE%20ENGINEERING-0B1220?style=flat-square"/>
-<img src="https://img.shields.io/badge/API%20DESIGN-0B1220?style=flat-square"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,react,nodejs,postgres,mongodb,git,github&theme=dark&perline=7"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,react,nodejs,postgres,mongodb,git,github&theme=light&perline=7"/>
+  <img src="https://skillicons.dev/icons?i=js,react,nodejs,postgres,mongodb,git,github&theme=dark&perline=7" alt="JavaScript، React، Node.js، PostgreSQL، MongoDB، Git و GitHub"/>
+</picture>
 
 </div>
+
+| حوزه مهندسی | فناوری‌ها و روش‌های مستندشده |
+|:---|:---|
+| **توسعه نرم‌افزار** | JavaScript · React · Node.js |
+| **داده** | PostgreSQL · MongoDB · طراحی پایگاه داده SQL |
+| **گردش‌کار مهندسی** | Git · GitHub · طراحی API · یکپارچه‌سازی سامانه‌ها |
 
 ---
 
 <div dir="rtl" align="right">
 
-<sub>۰۵ &nbsp; / &nbsp; پروژه‌های منتخب</sub>
+<sub>۰۵ &nbsp; / &nbsp; پروژه‌های مهندسی منتخب</sub>
 
-## ساخت سامانه‌هایی برای حل مسائل واقعی
+# سامانه‌هایی برای حل مسائل واقعی
 
-<sub>گزیده‌ای از پروژه‌ها و فعالیت‌های مهندسی نرم‌افزار</sub>
+<sub>چهار پروژه منتخب با تمرکزهای مهندسی متفاوت.</sub>
 
 </div>
 
@@ -324,76 +335,108 @@
 <tr>
 <td width="50%" valign="top">
 
-<sub>PROJECT 01 / COLLABORATION</sub>
+<sub>PROJECT 01 &nbsp; / &nbsp; COLLABORATION SYSTEMS</sub>
+
+<a href="https://github.com/imohsenrahmi/mrw">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/project-mrw.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="./profile/project-mrw-light.svg"/>
+    <img width="100%" src="./profile/project-mrw.svg" alt="کارت پویای مخزن MR Workspace"/>
+  </picture>
+</a>
 
 ### MR Workspace
 
-سامانه مدیریت تیم‌ها و وظایف با ساختار فضای کاری، تیم‌ها، بردها، مدیریت دسترسی، همکاری و گزارش‌گیری عملیاتی.
+<div dir="rtl" align="right">پلتفرم فول‌استک مدیریت تیم و پروژه، شامل فضاهای کاری، تیم‌ها، همکاری، بردهای Kanban، پیگیری وظایف، مدیریت دسترسی و گزارش‌های عملیاتی.</div>
+
+<sub>DOMAIN · TEAM COLLABORATION & WORK MANAGEMENT</sub>
 
 <sub>Next.js · React · Express · TypeScript · SQLite</sub>
-
-<br/>
 
 <a href="https://github.com/imohsenrahmi/mrw"><img src="https://img.shields.io/github/stars/imohsenrahmi/mrw?style=flat-square&label=STARS&color=0F766E" alt="ستاره‌های MR Workspace"/></a>
 <a href="https://github.com/imohsenrahmi/mrw"><img src="https://img.shields.io/github/last-commit/imohsenrahmi/mrw?style=flat-square&label=UPDATED&color=334155" alt="آخرین به‌روزرسانی MR Workspace"/></a>
 
-**<a href="https://github.com/imohsenrahmi/mrw">مشاهده پروژه ←</a>**
+**<a href="https://github.com/imohsenrahmi/mrw">مشاهده مخزن ↗</a>**
 
 </td>
 <td width="50%" valign="top">
 
-<sub>PROJECT 02 / GEOSPATIAL SYSTEMS</sub>
+<sub>PROJECT 02 &nbsp; / &nbsp; GEOSPATIAL INFORMATION SYSTEMS</sub>
+
+<a href="https://github.com/imohsenrahmi/LanEst">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/project-lanest.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="./profile/project-lanest-light.svg"/>
+    <img width="100%" src="./profile/project-lanest.svg" alt="کارت پویای مخزن LanEst"/>
+  </picture>
+</a>
 
 ### LanEst
 
-سامانه مدیریت اراضی و املاک با ساختار سازمانی، گردش اسناد، نقشه GIS، داده‌های مکانی و گزارش‌های مدیریتی.
+<div dir="rtl" align="right">سامانه مدیریت اراضی و املاک با ساختار سازمانی، گردش اسناد، نقشه‌های GIS، داده‌های مکانی و گزارش‌های مدیریتی.</div>
 
-<sub>Land Management · GIS · Spatial Data · Persian RTL</sub>
+<sub>DOMAIN · LAND, PROPERTY & GEOSPATIAL DATA</sub>
 
-<br/>
+<sub>GIS · Spatial Data · Document Workflows · Management Reporting</sub>
 
 <a href="https://github.com/imohsenrahmi/LanEst"><img src="https://img.shields.io/github/stars/imohsenrahmi/LanEst?style=flat-square&label=STARS&color=0F766E" alt="ستاره‌های LanEst"/></a>
 <a href="https://github.com/imohsenrahmi/LanEst"><img src="https://img.shields.io/github/last-commit/imohsenrahmi/LanEst?style=flat-square&label=UPDATED&color=334155" alt="آخرین به‌روزرسانی LanEst"/></a>
 
-**<a href="https://github.com/imohsenrahmi/LanEst">مشاهده پروژه ←</a>**
+**<a href="https://github.com/imohsenrahmi/LanEst">مشاهده مخزن ↗</a>**
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<sub>PROJECT 03 / AI EDUCATION</sub>
+<sub>PROJECT 03 &nbsp; / &nbsp; AI ENGINEERING EDUCATION</sub>
+
+<a href="https://github.com/imohsenrahmi/m_ai">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/project-mai.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="./profile/project-mai-light.svg"/>
+    <img width="100%" src="./profile/project-mai.svg" alt="کارت پویای مخزن M_Ai"/>
+  </picture>
+</a>
 
 ### M_Ai
 
-نقشه راه تعاملی و ساختارمند برای یادگیری مفاهیم و مسیرهای مهندسی هوش مصنوعی.
+<div dir="rtl" align="right">نقشه راه تعاملی و ساختارمند برای یادگیری مهندسی هوش مصنوعی؛ با سازمان‌دهی مفاهیم، مراحل یادگیری و منابع آموزشی.</div>
 
-<sub>AI Engineering · Interactive Learning · Persian RTL</sub>
+<sub>DOMAIN · STRUCTURED TECHNICAL LEARNING</sub>
 
-<br/>
+<sub>AI Engineering · Interactive Learning Roadmap</sub>
 
 <a href="https://github.com/imohsenrahmi/m_ai"><img src="https://img.shields.io/github/stars/imohsenrahmi/m_ai?style=flat-square&label=STARS&color=0F766E" alt="ستاره‌های M_Ai"/></a>
 <a href="https://github.com/imohsenrahmi/m_ai"><img src="https://img.shields.io/github/last-commit/imohsenrahmi/m_ai?style=flat-square&label=UPDATED&color=334155" alt="آخرین به‌روزرسانی M_Ai"/></a>
 
-**<a href="https://github.com/imohsenrahmi/m_ai">مشاهده پروژه ←</a>**
+**<a href="https://github.com/imohsenrahmi/m_ai">مشاهده مخزن ↗</a>**
 
 </td>
 <td width="50%" valign="top">
 
-<sub>PROJECT 04 / PERSONAL BRAND</sub>
+<sub>PROJECT 04 &nbsp; / &nbsp; PERSONAL DIGITAL IDENTITY</sub>
 
-### پورتفولیوی شخصی
+<a href="https://github.com/imohsenrahmi/portfolio">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/project-portfolio.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="./profile/project-portfolio-light.svg"/>
+    <img width="100%" src="./profile/project-portfolio.svg" alt="کارت پویای مخزن پورتفولیوی شخصی"/>
+  </picture>
+</a>
 
-وب‌سایت معرفی حرفه‌ای، توانمندی‌های فنی، تجربه مهندسی و پروژه‌های منتخب.
+### Personal Portfolio
 
-<sub>React · JavaScript · Personal Brand · Portfolio</sub>
+<div dir="rtl" align="right">پورتفولیوی حرفه‌ای با تمرکز بر مهندسی نرم‌افزار، توانمندی‌های فنی، تجربه حرفه‌ای و پروژه‌های منتخب.</div>
 
-<br/>
+<sub>DOMAIN · PROFESSIONAL PRESENTATION & PORTFOLIO</sub>
+
+<sub>React · JavaScript · Personal Brand</sub>
 
 <a href="https://github.com/imohsenrahmi/portfolio"><img src="https://img.shields.io/github/stars/imohsenrahmi/portfolio?style=flat-square&label=STARS&color=0F766E" alt="ستاره‌های پورتفولیو"/></a>
 <a href="https://github.com/imohsenrahmi/portfolio"><img src="https://img.shields.io/github/last-commit/imohsenrahmi/portfolio?style=flat-square&label=UPDATED&color=334155" alt="آخرین به‌روزرسانی پورتفولیو"/></a>
 
-**<a href="https://github.com/imohsenrahmi/portfolio">مشاهده پروژه ←</a>**
+**<a href="https://github.com/imohsenrahmi/portfolio">مشاهده مخزن ↗</a>**
 
 </td>
 </tr>
@@ -401,7 +444,7 @@
 
 <div align="center">
 
-<a href="https://github.com/imohsenrahmi?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-مشاهده%20تمام%20پروژه‌ها-0B1220?style=for-the-badge&logo=github&logoColor=67E8F9" alt="مشاهده تمام پروژه‌ها"/></a>
+<a href="https://github.com/imohsenrahmi?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-ALL%20REPOSITORIES-10243D?style=for-the-badge&logo=github&logoColor=67E8F9" alt="مشاهده تمام مخازن"/></a>
 
 </div>
 
@@ -411,99 +454,28 @@
 
 <sub>۰۶ &nbsp; / &nbsp; فرایند مهندسی</sub>
 
-## از مسئله تا راهکار
+# از شناخت مسئله تا تکامل راهکار
 
 </div>
 
-<table>
-<tr>
-<td width="16%" align="center">
+<div align="center">
 
-**۰۱**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/engineering-flow-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./profile/engineering-flow-light.svg"/>
+  <img width="100%" src="./profile/engineering-flow-dark.svg" alt="شش گام مهندسی: شناخت، تحلیل، مدل‌سازی، معماری، توسعه و تکامل"/>
+</picture>
 
-<br/>
+</div>
 
-شناخت
-
-</td>
-<td width="16%" align="center">
-
-**۰۲**
-
-<br/>
-
-تحلیل
-
-</td>
-<td width="16%" align="center">
-
-**۰۳**
-
-<br/>
-
-مدل‌سازی
-
-</td>
-<td width="16%" align="center">
-
-**۰۴**
-
-<br/>
-
-معماری
-
-</td>
-<td width="16%" align="center">
-
-**۰۵**
-
-<br/>
-
-توسعه
-
-</td>
-<td width="16%" align="center">
-
-**۰۶**
-
-<br/>
-
-تکامل
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<th width="25%" align="right">اصل مهندسی</th>
-<th align="right">تعهد حرفه‌ای</th>
-</tr>
-<tr>
-<td><strong>شفافیت</strong></td>
-<td>شناخت دقیق مسئله پیش از انتخاب راهکار فنی.</td>
-</tr>
-<tr>
-<td><strong>ساختار</strong></td>
-<td>تعریف مسئولیت‌ها، مرزها و روابط مشخص.</td>
-</tr>
-<tr>
-<td><strong>یکپارچگی</strong></td>
-<td>حفظ صحت و سازگاری داده و رفتار سیستم.</td>
-</tr>
-<tr>
-<td><strong>نگهداری‌پذیری</strong></td>
-<td>طراحی نرم‌افزار قابل فهم و قابل بهبود.</td>
-</tr>
-<tr>
-<td><strong>توسعه‌پذیری</strong></td>
-<td>آماده‌سازی سیستم برای نیازها و تغییرات آینده.</td>
-</tr>
-<tr>
-<td><strong>ارزش‌آفرینی</strong></td>
-<td>تمرکز بر نتیجه واقعی و اثر عملیاتی.</td>
-</tr>
-</table>
+| اصل مهندسی | تعهد حرفه‌ای |
+|:---|:---|
+| **شفافیت** | شناخت دقیق مسئله پیش از انتخاب راهکار فنی. |
+| **ساختار** | تعریف مرزها، مسئولیت‌ها و ارتباطات مشخص. |
+| **یکپارچگی** | حفظ صحت و سازگاری داده و رفتار سیستم. |
+| **نگهداری‌پذیری** | ساخت نرم‌افزاری قابل فهم و قابل بهبود. |
+| **توسعه‌پذیری** | آماده‌سازی سیستم برای نیازها و تغییرات آینده. |
+| **اثرگذاری** | تمرکز بر نتایج معنادار و ارزش عملیاتی واقعی. |
 
 ---
 
@@ -511,24 +483,44 @@
 
 <sub>۰۷ &nbsp; / &nbsp; فعالیت زنده گیت‌هاب</sub>
 
-## جریان فعالیت و مشارکت
+# جریان مداوم فعالیت و مشارکت
 
-<sub>آمار و نمودار فعالیت گیت‌هاب که به‌صورت خودکار به‌روزرسانی می‌شوند.</sub>
+<sub>آمار خودکار پروفایل، توزیع زبان‌های برنامه‌نویسی و فعالیت مشارکت‌ها.</sub>
 
 </div>
 
 <div align="center">
 
-<a href="https://github.com/imohsenrahmi"><img width="49%" src="./profile/stats.svg" alt="آمار گیت‌هاب"/></a>
-<a href="https://github.com/imohsenrahmi"><img width="49%" src="./profile/top-langs.svg" alt="زبان‌های برنامه‌نویسی"/></a>
+<table>
+<tr>
+<td width="50%" align="center">
 
-<br/><br/>
+**آمار گیت‌هاب**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/stats.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./profile/stats-light.svg"/>
+  <img width="100%" src="./profile/stats.svg" alt="آمار خودکار گیت‌هاب"/>
+</picture>
+
+</td>
+<td width="50%" align="center">
+
+**توزیع زبان‌ها**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./profile/top-langs-light.svg"/>
+  <img width="100%" src="./profile/top-langs.svg" alt="زبان‌های برنامه‌نویسی پرکاربرد"/>
+</picture>
+
+</td>
+</tr>
+</table>
 
 ### CONTRIBUTION FLOW
 
-<sub>نمایی از فعالیت‌ها و مشارکت‌های ثبت‌شده در گیت‌هاب</sub>
-
-<br/>
+<sub>نمودار مشارکت‌ها به‌صورت خودکار تولید و در شاخه `output` منتشر می‌شود.</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/imohsenrahmi/imohsenrahmi/output/github-snake-dark.svg"/>
@@ -536,37 +528,27 @@
   <img width="100%" src="https://raw.githubusercontent.com/imohsenrahmi/imohsenrahmi/output/github-snake.svg" alt="انیمیشن مشارکت‌های گیت‌هاب"/>
 </picture>
 
-<br/><br/>
-
-<a href="https://github.com/imohsenrahmi"><img src="https://img.shields.io/badge/GITHUB-مشاهده%20پروفایل-0B1220?style=for-the-badge&logo=github&logoColor=67E8F9" alt="مشاهده گیت‌هاب"/></a>
-
 </div>
 
 ---
 
-<div align="center">
+<div align="center" dir="rtl">
 
 <sub>۰۸ &nbsp; / &nbsp; فلسفه مهندسی</sub>
 
-## نرم‌افزار حرفه‌ای با پرسش درست آغاز می‌شود.
+# نرم‌افزار حرفه‌ای با پرسش درست آغاز می‌شود.
 
-<br/>
+**مسئله را بشناس.** &nbsp; / &nbsp; **سیستم را طراحی کن.**
 
-**مسئله را بشناس.**
-
-**سیستم را طراحی کن.**
-
-**راهکار را مهندسی کن.**
-
-**ارزش ماندگار خلق کن.**
+**راهکار را مهندسی کن.** &nbsp; / &nbsp; **ارزش ماندگار خلق کن.**
 
 </div>
 
 <div dir="rtl" align="right">
 
-من معتقدم کیفیت نرم‌افزار حاصل ترکیب تفکر تحلیلی، نگاه معماری، نظم مهندسی و شناخت عمیق نیازهای واقعی است.
+من معتقدم کیفیت نرم‌افزار حاصل ترکیب تفکر تحلیلی، نگاه معماری، نظم مهندسی و شناخت عمیق افراد و فرایندهایی است که یک سامانه برای خدمت به آن‌ها طراحی می‌شود.
 
-هدف تنها ارائه قابلیت نیست؛ بلکه خلق سیستمی است که قابل اعتماد، قابل نگهداری، توسعه‌پذیر و ارزشمند باشد.
+هدف تنها ارائه قابلیت نیست؛ بلکه خلق نرم‌افزاری است که با تغییر نیازها همچنان قابل فهم، قابل اعتماد، سازگار و ارزشمند باقی بماند.
 
 </div>
 
@@ -574,29 +556,23 @@
 
 ---
 
-<div align="center">
+<div align="center" dir="rtl">
 
 <sub>۰۹ &nbsp; / &nbsp; ارتباط و همکاری</sub>
 
 # بیایید راهکارهای ارزشمند مهندسی کنیم.
 
-از همکاری در چالش‌های مهندسی نرم‌افزار، گفت‌وگوهای معماری، تحلیل سیستم و توسعه راهکارهای اثرگذار استقبال می‌کنم.
-
-<br/><br/>
-
-<a href="https://github.com/imohsenrahmi"><img src="https://img.shields.io/badge/GITHUB-محسن%20رحمی-181717?style=for-the-badge&logo=github&logoColor=white" alt="گیت‌هاب محسن رحمی"/></a>
-<a href="https://github.com/imohsenrahmi/portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-وب‌سایت%20شخصی-334155?style=for-the-badge&logo=googlechrome&logoColor=white" alt="وب‌سایت شخصی"/></a>
-
-<br/><br/>
-
-<strong>MR — ENGINEERING BEYOND CODE</strong>
+از همکاری در چالش‌های مهندسی نرم‌افزار، گفت‌وگوهای معماری، تحلیل سیستم و توسعه راهکارهایی با اثر واقعی استقبال می‌کنم.
 
 <br/>
 
-<sub>محسن رحمی · مهندسی نرم‌افزار · تفکر سیستمی</sub>
+<a href="https://github.com/imohsenrahmi"><img src="https://img.shields.io/badge/GITHUB-MOHSEN%20RAHMI-10243D?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="گیت‌هاب محسن رحمی"/></a>
+<a href="https://github.com/imohsenrahmi/portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-0F766E?style=for-the-badge&logo=googlechrome&logoColor=F8FAFC" alt="پورتفولیوی شخصی"/></a>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,45:10243D,100:07111F&height=130&section=footer" alt="پایان پروفایل MR"/>
+**MR — ENGINEERING BEYOND CODE**
+
+<sub>محسن رحمی &nbsp; · &nbsp; مهندسی نرم‌افزار &nbsp; · &nbsp; تفکر سیستمی</sub>
 
 </div>

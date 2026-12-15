@@ -1,43 +1,32 @@
- <div align="right">
-  <a href="./README.md"><img src="https://img.shields.io/badge/●%20ENGLISH-01%20ACTIVE-0F766E?style=for-the-badge&labelColor=0B1220" alt="English — selected"></a>
-  <a href="./README.fa.md"><img src="https://img.shields.io/badge/FA-%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-334155?style=for-the-badge&labelColor=0B1220" alt="نسخه فارسی"></a>
+<div align="right">
+  <sub>LANGUAGE &nbsp; / &nbsp; <strong>ENGLISH</strong> &nbsp; · &nbsp; <a href="./README.fa.md">فارسی</a></sub>
 </div>
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,40:10243D,75:124E59,100:0F766E&height=250&section=header&text=MOHSEN%20RAHMI&fontSize=56&fontColor=F8FAFC&fontAlignY=36&desc=SOFTWARE%20ENGINEER%20%20%2F%20%20SYSTEMS%20ANALYST%20%20%2F%20%20FULL-STACK%20DEVELOPER&descSize=13&descAlignY=57&animation=fadeIn" alt="Mohsen Rahmi — Engineering Beyond Code"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/hero-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./profile/hero-light.svg"/>
+  <img width="100%" src="./profile/hero-dark.svg" alt="Mohsen Rahmi — MR, Engineering Beyond Code"/>
+</picture>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2600&pause=850&color=67E8F9&center=true&vCenter=true&width=850&height=42&lines=ENGINEERING+BEYOND+CODE.;FROM+BUSINESS+ANALYSIS+TO+SYSTEM+ARCHITECTURE.;DESIGNING+SYSTEMS.+ENGINEERING+SOLUTIONS.;TURNING+COMPLEXITY+INTO+CLARITY." alt="Animated engineering introduction"/>
-
-<br/><br/>
-
-<sub>ANALYTICAL THINKING &nbsp; / &nbsp; ARCHITECTURAL VISION &nbsp; / &nbsp; ENGINEERING EXECUTION</sub>
-
-<br/><br/>
-
-<a href="https://github.com/imohsenrahmi"><img src="https://img.shields.io/badge/EXPLORE-GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://github.com/imohsenrahmi?tab=repositories"><img src="https://img.shields.io/badge/DISCOVER-PROJECTS-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
-<a href="https://github.com/imohsenrahmi/portfolio"><img src="https://img.shields.io/badge/PERSONAL-PORTFOLIO-155E75?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-
-<br/><br/>
-
-<strong>ANALYZE WITH PRECISION. ARCHITECT WITH VISION. ENGINEER WITH PURPOSE.</strong>
+<a href="https://github.com/imohsenrahmi"><img src="https://img.shields.io/badge/GITHUB-PROFILE-10243D?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="GitHub profile"/></a>
+<a href="https://github.com/imohsenrahmi?tab=repositories"><img src="https://img.shields.io/badge/SELECTED-REPOSITORIES-0F766E?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="Repositories"/></a>
+<a href="https://github.com/imohsenrahmi/portfolio"><img src="https://img.shields.io/badge/PERSONAL-PORTFOLIO-155E75?style=for-the-badge&logo=googlechrome&logoColor=F8FAFC" alt="Personal portfolio"/></a>
 
 <br/>
 
-<sub>MR — ENGINEERING BEYOND CODE</sub>
+<sub>ANALYZE WITH PRECISION. &nbsp; ARCHITECT WITH VISION. &nbsp; ENGINEER WITH PURPOSE.</sub>
 
 </div>
 
-<br/>
-
 <div align="center">
 
-| PROFILE VIEWS | FOLLOWERS | MONTHLY ACTIVITY | AUTOMATION |
+| PROFILE VIEWS | FOLLOWERS | MONTHLY COMMITS | VISUALS WORKFLOW |
 |:---:|:---:|:---:|:---:|
-| <img src="https://komarev.com/ghpvc/?username=imohsenrahmi&label=VIEWS&color=0F766E&style=flat-square" alt="Profile views"/> | <img src="https://img.shields.io/github/followers/imohsenrahmi?label=FOLLOWERS&style=flat-square&color=0F766E" alt="Followers"/> | <img src="https://img.shields.io/github/commit-activity/m/imohsenrahmi/imohsenrahmi?label=COMMITS&style=flat-square&color=155E75" alt="Monthly activity"/> | <img src="https://img.shields.io/github/actions/workflow/status/imohsenrahmi/imohsenrahmi/profile-visuals.yml?label=VISUALS&style=flat-square" alt="Visuals workflow"/> |
+| <img src="https://komarev.com/ghpvc/?username=imohsenrahmi&label=VIEWS&color=0F766E&style=flat-square" alt="Profile views"/> | <img src="https://img.shields.io/github/followers/imohsenrahmi?label=FOLLOWERS&style=flat-square&color=0F766E" alt="Followers"/> | <img src="https://img.shields.io/github/commit-activity/m/imohsenrahmi/imohsenrahmi?label=COMMITS&style=flat-square&color=155E75" alt="Monthly commit activity"/> | <img src="https://img.shields.io/github/actions/workflow/status/imohsenrahmi/imohsenrahmi/profile-visuals.yml?label=REFRESH&style=flat-square" alt="Profile visuals workflow status"/> |
 
 </div>
 
@@ -53,21 +42,52 @@
 
 </div>
 
-## About Me
-
 I am **Mohsen Rahmi** — a Software Engineer, Full-Stack Developer, and Systems Analyst working across software engineering, information systems, software architecture, and database design.
 
-My perspective goes beyond implementation. I approach software development as a complete engineering discipline — beginning with understanding the problem and ending with a solution that is structured, maintainable, and aligned with real-world requirements.
+I approach software development as an end-to-end engineering discipline: understand the problem, model the domain, design the architecture, implement the solution, and keep improving it as real-world needs evolve.
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| ANALYSIS | ARCHITECTURE |
-|:---:|:---:|
-| Understanding business needs, workflows, constraints, and requirements. | Designing system structures, relationships, and technical foundations. |
-| **ENGINEERING** | **EVOLUTION** |
-| Building applications, databases, APIs, and integrations. | Improving reliability, maintainability, performance, and long-term value. |
+<sub>01 / ANALYSIS</sub>
 
-</div>
+### Understand the problem
+
+Identify business needs, workflows, constraints, requirements, and the context in which a system must operate.
+
+</td>
+<td width="50%" valign="top">
+
+<sub>02 / ARCHITECTURE</sub>
+
+### Give the system structure
+
+Define responsibilities, information models, relationships, and the technical foundations of a solution.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<sub>03 / ENGINEERING</sub>
+
+### Turn design into software
+
+Build applications, databases, APIs, integrations, and maintainable end-to-end implementations.
+
+</td>
+<td width="50%" valign="top">
+
+<sub>04 / EVOLUTION</sub>
+
+### Improve what is delivered
+
+Support reliability, maintainability, optimization, and long-term value as requirements change.
+
+</td>
+</tr>
+</table>
 
 My objective is to transform complexity into clarity and business requirements into well-engineered software.
 
@@ -75,24 +95,21 @@ My objective is to transform complexity into clarity and business requirements i
 
 <div align="center">
 
-<sub>02 &nbsp; / &nbsp; PROFESSIONAL EXPERIENCE</sub>
+<sub>02 &nbsp; / &nbsp; ENTERPRISE ENGINEERING EXPERIENCE</sub>
 
 # 13
 
-### FULL-STACK INFORMATION SYSTEMS
+### INFORMATION & SOFTWARE SYSTEMS
 
-<sub>Contributed to the lifecycle of 13 information and software systems for the Ministry of Education.</sub>
+**Contributed to the engineering lifecycle of 13 information and software systems for the Ministry of Education.**
 
-<br/>
-
-<img src="https://img.shields.io/badge/SYSTEMS%20ANALYSIS-0F766E?style=flat-square"/>
-<img src="https://img.shields.io/badge/SOFTWARE%20ARCHITECTURE-155E75?style=flat-square"/>
-<img src="https://img.shields.io/badge/DATABASE%20ENGINEERING-1D4ED8?style=flat-square"/>
-<img src="https://img.shields.io/badge/FULL--STACK%20DEVELOPMENT-334155?style=flat-square"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/experience-flow-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./profile/experience-flow-light.svg"/>
+  <img width="100%" src="./profile/experience-flow-dark.svg" alt="Four lifecycle stages: analysis, architecture, development, delivery and evolution"/>
+</picture>
 
 </div>
-
-My professional experience includes participation in the engineering lifecycle of **13 full-stack information systems for the Ministry of Education**.
 
 <table>
 <tr>
@@ -100,9 +117,7 @@ My professional experience includes participation in the engineering lifecycle o
 
 <sub>PHASE 01</sub>
 
-### ANALYSIS
-
-Understanding the problem and defining system requirements.
+### Analysis
 
 - Requirements engineering
 - Business process analysis
@@ -115,9 +130,7 @@ Understanding the problem and defining system requirements.
 
 <sub>PHASE 02</sub>
 
-### ARCHITECTURE
-
-Establishing the structure and technical foundation.
+### Architecture
 
 - Software architecture
 - System modeling
@@ -132,9 +145,7 @@ Establishing the structure and technical foundation.
 
 <sub>PHASE 03</sub>
 
-### DEVELOPMENT
-
-Turning designs into functional software.
+### Development
 
 - Full-stack implementation
 - Frontend and backend
@@ -147,9 +158,7 @@ Turning designs into functional software.
 
 <sub>PHASE 04</sub>
 
-### DELIVERY & EVOLUTION
-
-Supporting implementation and continuous improvement.
+### Delivery & Evolution
 
 - System implementation
 - Deployment and delivery
@@ -161,7 +170,7 @@ Supporting implementation and continuous improvement.
 </tr>
 </table>
 
-The most valuable aspect of this experience is understanding software as an integrated system — where business logic, data, architecture, interfaces, and organizational workflows must work together.
+This experience has strengthened my understanding of software as an integrated information system — where business logic, data, architecture, interfaces, and organizational workflows must work together.
 
 ---
 
@@ -230,7 +239,7 @@ Building reliable information and database foundations.
 </td>
 <td width="50%" valign="top">
 
-<sub>04 / BUSINESS INTELLIGENCE</sub>
+<sub>04 / BUSINESS & SYSTEMS ANALYSIS</sub>
 
 ### Business & Systems Analysis
 
@@ -256,18 +265,19 @@ Connecting organizational requirements to technical solutions.
 
 # TOOLS THAT TURN IDEAS INTO SYSTEMS
 
-<br/>
-
-<img src="https://skillicons.dev/icons?i=js,react,nodejs,postgres,mongodb,git,github&theme=dark&perline=7" alt="Technology ecosystem"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/SOFTWARE%20ARCHITECTURE-0B1220?style=flat-square"/>
-<img src="https://img.shields.io/badge/SYSTEMS%20ANALYSIS-0B1220?style=flat-square"/>
-<img src="https://img.shields.io/badge/DATABASE%20ENGINEERING-0B1220?style=flat-square"/>
-<img src="https://img.shields.io/badge/API%20DESIGN-0B1220?style=flat-square"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,react,nodejs,postgres,mongodb,git,github&theme=dark&perline=7"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,react,nodejs,postgres,mongodb,git,github&theme=light&perline=7"/>
+  <img src="https://skillicons.dev/icons?i=js,react,nodejs,postgres,mongodb,git,github&theme=dark&perline=7" alt="JavaScript, React, Node.js, PostgreSQL, MongoDB, Git, and GitHub"/>
+</picture>
 
 </div>
+
+| ENGINEERING AREA | DOCUMENTED TECHNOLOGIES & PRACTICES |
+|:---|:---|
+| **Application** | JavaScript · React · Node.js |
+| **Data** | PostgreSQL · MongoDB · SQL database design |
+| **Engineering workflow** | Git · GitHub · API design · System integration |
 
 ---
 
@@ -275,9 +285,9 @@ Connecting organizational requirements to technical solutions.
 
 <sub>05 &nbsp; / &nbsp; SELECTED ENGINEERING WORK</sub>
 
-# BUILDING SYSTEMS THAT SOLVE REAL PROBLEMS.
+# SYSTEMS BUILT AROUND REAL PROBLEMS.
 
-<sub>A selection of software systems, engineering projects, and technical initiatives.</sub>
+<sub>Four selected projects, each with its own engineering focus.</sub>
 
 </div>
 
@@ -285,76 +295,108 @@ Connecting organizational requirements to technical solutions.
 <tr>
 <td width="50%" valign="top">
 
-<sub>PROJECT 01 &nbsp; / &nbsp; COLLABORATION</sub>
+<sub>PROJECT 01 &nbsp; / &nbsp; COLLABORATION SYSTEMS</sub>
+
+<a href="https://github.com/imohsenrahmi/mrw">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/project-mrw.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="./profile/project-mrw-light.svg"/>
+    <img width="100%" src="./profile/project-mrw.svg" alt="Dynamic GitHub repository card for MR Workspace"/>
+  </picture>
+</a>
 
 ### MR Workspace
 
-A team and task management platform featuring hierarchical workspaces, teams, boards, task management, access control, collaboration, and operational reporting.
+A full-stack team and project management platform involving workspaces, teams, collaboration, Kanban boards, task tracking, access management, and operational reporting.
+
+<sub>DOMAIN · TEAM COLLABORATION & WORK MANAGEMENT</sub>
 
 <sub>Next.js · React · Express · TypeScript · SQLite</sub>
-
-<br/>
 
 <a href="https://github.com/imohsenrahmi/mrw"><img src="https://img.shields.io/github/stars/imohsenrahmi/mrw?style=flat-square&label=STARS&color=0F766E" alt="MR Workspace stars"/></a>
 <a href="https://github.com/imohsenrahmi/mrw"><img src="https://img.shields.io/github/last-commit/imohsenrahmi/mrw?style=flat-square&label=UPDATED&color=334155" alt="MR Workspace last update"/></a>
 
-**<a href="https://github.com/imohsenrahmi/mrw">EXPLORE PROJECT →</a>**
+**<a href="https://github.com/imohsenrahmi/mrw">OPEN REPOSITORY ↗</a>**
 
 </td>
 <td width="50%" valign="top">
 
-<sub>PROJECT 02 &nbsp; / &nbsp; GEOSPATIAL SYSTEMS</sub>
+<sub>PROJECT 02 &nbsp; / &nbsp; GEOSPATIAL INFORMATION SYSTEMS</sub>
+
+<a href="https://github.com/imohsenrahmi/LanEst">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/project-lanest.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="./profile/project-lanest-light.svg"/>
+    <img width="100%" src="./profile/project-lanest.svg" alt="Dynamic GitHub repository card for LanEst"/>
+  </picture>
+</a>
 
 ### LanEst
 
-A land and property management application with organizational structures, document workflows, GIS mapping, spatial information, and administrative reporting.
+A land and property management system involving organizational structure, document workflows, GIS maps, spatial data, and management reporting.
 
-<sub>Land Management · GIS · Spatial Data · Persian RTL</sub>
+<sub>DOMAIN · LAND, PROPERTY & GEOSPATIAL DATA</sub>
 
-<br/>
+<sub>GIS · Spatial Data · Document Workflows · Management Reporting</sub>
 
 <a href="https://github.com/imohsenrahmi/LanEst"><img src="https://img.shields.io/github/stars/imohsenrahmi/LanEst?style=flat-square&label=STARS&color=0F766E" alt="LanEst stars"/></a>
 <a href="https://github.com/imohsenrahmi/LanEst"><img src="https://img.shields.io/github/last-commit/imohsenrahmi/LanEst?style=flat-square&label=UPDATED&color=334155" alt="LanEst last update"/></a>
 
-**<a href="https://github.com/imohsenrahmi/LanEst">EXPLORE PROJECT →</a>**
+**<a href="https://github.com/imohsenrahmi/LanEst">OPEN REPOSITORY ↗</a>**
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<sub>PROJECT 03 &nbsp; / &nbsp; AI EDUCATION</sub>
+<sub>PROJECT 03 &nbsp; / &nbsp; AI ENGINEERING EDUCATION</sub>
+
+<a href="https://github.com/imohsenrahmi/m_ai">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/project-mai.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="./profile/project-mai-light.svg"/>
+    <img width="100%" src="./profile/project-mai.svg" alt="Dynamic GitHub repository card for M_Ai"/>
+  </picture>
+</a>
 
 ### M_Ai
 
-An interactive learning roadmap for AI Engineering, designed to organize concepts, learning stages, and educational resources.
+An interactive and structured learning roadmap for Artificial Intelligence Engineering, organizing concepts, learning stages, and educational resources.
 
-<sub>AI Engineering · Interactive Learning · Persian RTL</sub>
+<sub>DOMAIN · STRUCTURED TECHNICAL LEARNING</sub>
 
-<br/>
+<sub>AI Engineering · Interactive Learning Roadmap</sub>
 
 <a href="https://github.com/imohsenrahmi/m_ai"><img src="https://img.shields.io/github/stars/imohsenrahmi/m_ai?style=flat-square&label=STARS&color=0F766E" alt="M_Ai stars"/></a>
 <a href="https://github.com/imohsenrahmi/m_ai"><img src="https://img.shields.io/github/last-commit/imohsenrahmi/m_ai?style=flat-square&label=UPDATED&color=334155" alt="M_Ai last update"/></a>
 
-**<a href="https://github.com/imohsenrahmi/m_ai">EXPLORE PROJECT →</a>**
+**<a href="https://github.com/imohsenrahmi/m_ai">OPEN REPOSITORY ↗</a>**
 
 </td>
 <td width="50%" valign="top">
 
-<sub>PROJECT 04 &nbsp; / &nbsp; PERSONAL BRAND</sub>
+<sub>PROJECT 04 &nbsp; / &nbsp; PERSONAL DIGITAL IDENTITY</sub>
+
+<a href="https://github.com/imohsenrahmi/portfolio">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/project-portfolio.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="./profile/project-portfolio-light.svg"/>
+    <img width="100%" src="./profile/project-portfolio.svg" alt="Dynamic GitHub repository card for Personal Portfolio"/>
+  </picture>
+</a>
 
 ### Personal Portfolio
 
-A personal portfolio presenting my engineering profile, technical capabilities, professional experience, and selected work.
+A professional portfolio focused on software engineering, technical capabilities, professional experience, and selected projects.
 
-<sub>React · JavaScript · Personal Brand · Portfolio</sub>
+<sub>DOMAIN · PROFESSIONAL PRESENTATION & PORTFOLIO</sub>
 
-<br/>
+<sub>React · JavaScript · Personal Brand</sub>
 
 <a href="https://github.com/imohsenrahmi/portfolio"><img src="https://img.shields.io/github/stars/imohsenrahmi/portfolio?style=flat-square&label=STARS&color=0F766E" alt="Portfolio stars"/></a>
 <a href="https://github.com/imohsenrahmi/portfolio"><img src="https://img.shields.io/github/last-commit/imohsenrahmi/portfolio?style=flat-square&label=UPDATED&color=334155" alt="Portfolio last update"/></a>
 
-**<a href="https://github.com/imohsenrahmi/portfolio">EXPLORE PROJECT →</a>**
+**<a href="https://github.com/imohsenrahmi/portfolio">OPEN REPOSITORY ↗</a>**
 
 </td>
 </tr>
@@ -362,7 +404,7 @@ A personal portfolio presenting my engineering profile, technical capabilities, 
 
 <div align="center">
 
-<a href="https://github.com/imohsenrahmi?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-0B1220?style=for-the-badge&logo=github&logoColor=67E8F9" alt="Explore all repositories"/></a>
+<a href="https://github.com/imohsenrahmi?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-ALL%20REPOSITORIES-10243D?style=for-the-badge&logo=github&logoColor=67E8F9" alt="Explore all repositories"/></a>
 
 </div>
 
@@ -370,72 +412,19 @@ A personal portfolio presenting my engineering profile, technical capabilities, 
 
 <div align="center">
 
-<sub>06 &nbsp; / &nbsp; ENGINEERING WORKFLOW</sub>
+<sub>06 &nbsp; / &nbsp; ENGINEERING PROCESS</sub>
 
-# FROM PROBLEM TO SOLUTION
+# FROM UNDERSTANDING TO EVOLUTION
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/engineering-flow-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./profile/engineering-flow-light.svg"/>
+  <img width="100%" src="./profile/engineering-flow-dark.svg" alt="Six engineering steps: understanding, analysis, modeling, architecture, development, and evolution"/>
+</picture>
 
 </div>
 
-<table>
-<tr>
-<td align="center" width="16%">
-
-**01**
-
-<br/>
-
-DISCOVER
-
-</td>
-<td align="center" width="16%">
-
-**02**
-
-<br/>
-
-ANALYZE
-
-</td>
-<td align="center" width="16%">
-
-**03**
-
-<br/>
-
-MODEL
-
-</td>
-<td align="center" width="16%">
-
-**04**
-
-<br/>
-
-ARCHITECT
-
-</td>
-<td align="center" width="16%">
-
-**05**
-
-<br/>
-
-ENGINEER
-
-</td>
-<td align="center" width="16%">
-
-**06**
-
-<br/>
-
-EVOLVE
-
-</td>
-</tr>
-</table>
-
-| PRINCIPLE | ENGINEERING COMMITMENT |
+| ENGINEERING PRINCIPLE | COMMITMENT |
 |:---|:---|
 | **Clarity** | Understand the real problem before selecting a technical solution. |
 | **Structure** | Establish clear boundaries, responsibilities, and relationships. |
@@ -452,30 +441,44 @@ EVOLVE
 
 # THE WORK NEVER STANDS STILL.
 
-<sub>Automatically refreshed GitHub statistics and contribution activity.</sub>
+<sub>Automated profile statistics, language distribution, and contribution activity.</sub>
 
-<br/><br/>
+<table>
+<tr>
+<td width="50%" align="center">
 
-<a href="https://github.com/imohsenrahmi"><img width="49%" src="./profile/stats.svg" alt="GitHub statistics"/></a>
-<a href="https://github.com/imohsenrahmi"><img width="49%" src="./profile/top-langs.svg" alt="Most used languages"/></a>
+**GITHUB STATISTICS**
 
-<br/><br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/stats.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./profile/stats-light.svg"/>
+  <img width="100%" src="./profile/stats.svg" alt="Automated GitHub statistics"/>
+</picture>
+
+</td>
+<td width="50%" align="center">
+
+**LANGUAGE DISTRIBUTION**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./profile/top-langs-light.svg"/>
+  <img width="100%" src="./profile/top-langs.svg" alt="Automated most-used programming languages"/>
+</picture>
+
+</td>
+</tr>
+</table>
 
 ### CONTRIBUTION FLOW
 
-<sub>A visual timeline of GitHub contributions, refreshed automatically.</sub>
-
-<br/>
+<sub>Contribution history generated automatically and published to the `output` branch.</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/imohsenrahmi/imohsenrahmi/output/github-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/imohsenrahmi/imohsenrahmi/output/github-snake.svg"/>
   <img width="100%" src="https://raw.githubusercontent.com/imohsenrahmi/imohsenrahmi/output/github-snake.svg" alt="Animated GitHub contribution activity"/>
 </picture>
-
-<br/><br/>
-
-<a href="https://github.com/imohsenrahmi"><img src="https://img.shields.io/badge/OPEN%20GITHUB-0B1220?style=for-the-badge&logo=github&logoColor=67E8F9" alt="Open GitHub"/></a>
 
 </div>
 
@@ -489,13 +492,9 @@ EVOLVE
 
 <br/>
 
-**UNDERSTAND THE PROBLEM.**
+**UNDERSTAND THE PROBLEM.** &nbsp; / &nbsp; **DESIGN THE SYSTEM.**
 
-**DESIGN THE SYSTEM.**
-
-**ENGINEER THE SOLUTION.**
-
-**CREATE LASTING VALUE.**
+**ENGINEER THE SOLUTION.** &nbsp; / &nbsp; **CREATE LASTING VALUE.**
 
 </div>
 
@@ -515,19 +514,15 @@ The goal is not merely to deliver functionality. It is to create software that r
 
 I welcome challenging engineering problems, software architecture discussions, and opportunities to build solutions with real-world impact.
 
-<br/><br/>
+<br/>
 
-<a href="https://github.com/imohsenrahmi"><img src="https://img.shields.io/badge/GITHUB-MOHSEN%20RAHMI-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://github.com/imohsenrahmi/portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-334155?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://github.com/imohsenrahmi"><img src="https://img.shields.io/badge/GITHUB-MOHSEN%20RAHMI-10243D?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="GitHub — Mohsen Rahmi"/></a>
+<a href="https://github.com/imohsenrahmi/portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-0F766E?style=for-the-badge&logo=googlechrome&logoColor=F8FAFC" alt="Personal portfolio"/></a>
 
 <br/><br/>
 
 **MR — ENGINEERING BEYOND CODE**
 
-<sub>MOHSEN RAHMI · SOFTWARE ENGINEERING · SYSTEMS THINKING</sub>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,45:10243D,100:07111F&height=135&section=footer" alt="MR profile footer"/>
+<sub>MOHSEN RAHMI &nbsp; · &nbsp; SOFTWARE ENGINEERING &nbsp; · &nbsp; SYSTEMS THINKING</sub>
 
 </div>
