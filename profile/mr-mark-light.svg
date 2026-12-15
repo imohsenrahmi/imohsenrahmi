@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180" role="img" aria-labelledby="title desc">
+  <title id="title">MR monogram</title>
+  <desc id="desc">A connected geometric monogram combining the letters M and R.</desc>
+  <defs>
+    <linearGradient id="accent" x1="20" y1="30" x2="160" y2="155" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+  <path d="M27 145V34L87 88L147 34V140" fill="none" stroke="#10243D" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M87 88H112C133 88 146 100 146 116C146 133 133 144 112 144H87L151 168" fill="none" stroke="url(#accent)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="27" cy="145" r="5" fill="url(#accent)"/>
+</svg>

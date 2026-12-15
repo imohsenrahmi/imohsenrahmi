@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="310" viewBox="0 0 1100 310" role="img" aria-labelledby="title desc">
+  <title id="title">MOHSEN RAHMI — Engineering beyond code.</title>
+  <desc id="desc">SOFTWARE ENGINEER  ·  FULL-STACK DEVELOPER  ·  SYSTEMS ANALYST. From complex requirements to dependable software.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1100" y2="310" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A1424"/>
+      <stop offset="1" stop-color="#101F34"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#35C7D8"/>
+      <stop offset="1" stop-color="#62E6BC"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#35C7D8" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#35C7D8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#A5BACB" stroke-opacity=".10" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="1098" height="308" rx="25" fill="url(#background)" stroke="#26445A" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1098" height="308" rx="25" fill="url(#grid)"/>
+  <circle cx="842" cy="152" r="185" fill="url(#halo)"/>
+  
+  <g opacity=".75">
+    <circle cx="842" cy="152" r="112" fill="none" stroke="#26445A" stroke-width="1.2"/>
+    <circle cx="842" cy="152" r="78" fill="none" stroke="#26445A" stroke-width="1" stroke-dasharray="3 8"/>
+    <path d="M702 200L798 138L874 172L960 88" fill="none" stroke="url(#accent)" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M724 78L798 138L874 172L962 238" fill="none" stroke="#26445A" stroke-width="1.4"/>
+    <circle cx="724" cy="78" r="5" fill="#35C7D8"/>
+    <circle cx="798" cy="138" r="6" fill="#101F34" stroke="#35C7D8" stroke-width="2"/>
+    <circle cx="874" cy="172" r="5" fill="#62E6BC"/>
+    <circle cx="960" cy="88" r="7" fill="#101F34" stroke="#62E6BC" stroke-width="2"/>
+    <circle cx="962" cy="238" r="4" fill="#35C7D8"/>
+  </g>
+  <g transform="translate(58 70)">
+    <rect x="0" y="0" width="150" height="150" rx="31" fill="#101F34" fill-opacity=".78" stroke="#26445A" stroke-width="1.4"/>
+    <path d="M29 119V31L75 73L121 31V116" fill="none" stroke="#F3F7FB" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M75 73H96C113 73 123 83 123 96C123 109 113 118 96 118H75L126 138" fill="none" stroke="url(#accent)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="29" cy="119" r="4.3" fill="url(#accent)"/>
+  </g>
+  <g fill="#F3F7FB" font-family="Inter, Segoe UI, Arial, sans-serif" text-anchor="start" >
+    <text x="222" y="104" font-size="27" font-weight="700" letter-spacing="3.2">MOHSEN RAHMI</text>
+    <text x="222" y="143" font-size="13" font-weight="600" letter-spacing=".9" fill="#AFC0D0">SOFTWARE ENGINEER  ·  FULL-STACK DEVELOPER  ·  SYSTEMS ANALYST</text>
+    <text x="222" y="218" font-size="44" font-weight="700">Engineering beyond code.</text>
+    <text x="222" y="257" font-size="17" font-weight="400" fill="#AFC0D0">From complex requirements to dependable software.</text>
+  </g>
+  <path d="M54 280H220" stroke="url(#accent)" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
