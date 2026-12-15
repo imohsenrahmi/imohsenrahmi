@@ -38,7 +38,7 @@
     .not_bold { font-weight: 400 }
     .bold { font-weight: 700 }
     .icon {
-      fill: #64748B;
+      fill: #586069;
       display: block;
     }
   
